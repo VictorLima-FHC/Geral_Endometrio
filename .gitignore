@@ -10,4 +10,4 @@ env/
 
 *.log
 *.csv
-*.xlsx
+*.xlsx.DS_Store
